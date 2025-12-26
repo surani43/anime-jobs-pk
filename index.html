@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anime Jobs Pakistan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ANIME JOBS PAKISTAN</h1>
+    <p>Find Your Future Career</p>
+</header>
+
+<section class="hero">
+    <img src="anime.gif" class="anime">
+    <h2>Select Your Job Category</h2>
+</section>
+
+<section class="categories">
+    <div class="card" onclick="openJob('it')">IT & Software</div>
+    <div class="card" onclick="openJob('medical')">Medical</div>
+    <div class="card" onclick="openJob('teaching')">Teaching</div>
+    <div class="card" onclick="openJob('govt')">Government</div>
+</section>
+
+<section id="jobs" class="hidden">
+    <h2 id="jobTitle"></h2>
+    <p id="jobDesc"></p>
+    <button onclick="openForm()">Apply Now</button>
+</section>
+
+<section id="form" class="hidden">
+    <h2>Job Application</h2>
+
+    <form action="https://formsubmit.co/hadeedsubhan@gmail.com" method="POST" enctype="multipart/form-data">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="number" name="age" placeholder="Age" required>
+        <input type="date" name="dob" required>
+        <input type="text" name="qualification" placeholder="Qualification" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <input type="file" name="photo" required>
+
+        <input type="hidden" name="_captcha" value="false">
+        <button type="submit">Submit Application</button>
+    </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
